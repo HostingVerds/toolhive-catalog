@@ -1,0 +1,62 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.github.stacklok": {
+        "https://mcp.proxy.monster/mcp": {
+          "custom_metadata": {
+            "author": "proxy.monster",
+            "homepage": "https://proxy.monster/mcp",
+            "license": "MIT"
+          },
+          "overview": "## proxy.monster (Remote)\n\nproxy.monster's hosted MCP server lets an agent buy and manage residential, static ISP, datacenter, rotating datacenter and rotating IPv6 proxies in 195 countries over HTTP(S) and SOCKS5. It checks the account balance, lists products, prices and locations, gets exact quotes, generates ready-to-paste proxy lines and connection code, and lists services and traffic usage.\n\n### Setup\n\nCreate a proxy.monster account (e-mail and password, no KYC), then run `thv run proxy-monster-remote --remote-auth` and sign in with OAuth. For API-key authentication, create a key in the dashboard under Developers and run with `--remote-auth-bearer-token-file <TOKEN_FILE>`; this sends `Authorization: Bearer <key>`.\n\n### Costs\n\nBrowsing, quotes and proxy generation are free. `create_order` and `renew_service` pay from the prepaid account balance and only work when the connection is allowed to spend. See the [documentation](https://proxy.monster/mcp).",
+          "status": "Active",
+          "tags": [
+            "remote",
+            "proxies",
+            "web-scraping",
+            "data-collection"
+          ],
+          "tier": "Community",
+          "tools": [
+            "get_account",
+            "list_products",
+            "get_quote",
+            "list_locations",
+            "list_services",
+            "get_service",
+            "get_usage",
+            "generate_proxies",
+            "get_code_sample",
+            "create_topup_link",
+            "create_order",
+            "renew_service"
+          ]
+        }
+      }
+    }
+  },
+  "description": "Buy and manage residential, ISP, datacenter and IPv6 proxies with no KYC from any MCP client",
+  "icons": [
+    {
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "src": "https://proxy.monster/brand/logo-512.png"
+    }
+  ],
+  "name": "io.github.stacklok/proxy-monster-remote",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.proxy.monster/mcp"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/proxy-monster/mcp"
+  },
+  "title": "proxy.monster (Remote)",
+  "version": "1.0.0"
+}
